@@ -41,13 +41,6 @@ Netflix style streaming interface on the MERN stack, with its own catalog in Mon
 
 ---
 
-## Also on GitHub
-
-- **[psn-stock-bot](https://github.com/avielshaar/psn-stock-bot)**: Python bot that watches PlayStation gift card stock on Amazon.in and sends Telegram or WhatsApp alerts, with confirmation checks before alerting, saved state so a restart does not duplicate alerts, and a pytest suite over saved pages.
-- **[over-powered](https://github.com/avielshaar/over-powered)**: Godot multiplayer arena prototype with a Node.js realtime server.
-
----
-
 ## Tech stack
 
 | | |
