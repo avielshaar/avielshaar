@@ -10,7 +10,7 @@ I learn by shipping: each project below is something I planned, built, debugged 
 
 ### [Free-Natz](https://github.com/avielshaar/free-natz) · [live app](https://free-natz.surge.sh)
 
-A map first PWA for Israeli drivers: does this road have a public transport lane (נת"ץ) right now, and may I drive in it with my vehicle?
+A map first PWA for Israeli drivers: does this road have a public transport lane (נת"צ) right now, and may I drive in it with my vehicle?
 
 - 1,008 lane segments from the Ministry of Transport open dataset, with per day hours and allowed vehicle classes, so the same lane can be closed to a car and open to a taxi
 - GPS matching that averages the last seconds of movement and drops lanes running across your direction of travel
